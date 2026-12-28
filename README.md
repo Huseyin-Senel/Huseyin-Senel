@@ -49,54 +49,6 @@
          </picture>
     </td>       
   </tr>
-   <tr>
-      <td>
-         <a href="https://github.com/Huseyin-Senel/Swing-the-Ball-Game">
-            <picture>
-               <source
-                       srcset="https://github-readme-stats.vercel.app/api/pin/?username=Huseyin-Senel&repo=Swing-the-Ball-Game&theme=radical&hide_border=true&border_radius=20"
-                       media="(prefers-color-scheme: dark)"
-                       />
-               <img height=150 width=470 align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Huseyin-Senel&repo=Swing-the-Ball-Game&theme=buefy&hide_border=true&border_radius=20&bg_color=f6f8fa" alt="Swing-the-Ball-Game" />
-            </picture>
-         </a>
-      </td>
-      <td>
-         <a href="https://github.com/Huseyin-Senel/stokTakip">
-          <picture>
-            <source
-                    srcset="https://github-readme-stats.vercel.app/api/pin/?username=Huseyin-Senel&repo=stokTakip&theme=radical&hide_border=true&border_radius=20"
-                    media="(prefers-color-scheme: dark)"
-                    />
-            <img height=150 width=470 align="center" height=220 src="https://github-readme-stats.vercel.app/api/pin/?username=Huseyin-Senel&repo=stokTakip&theme=buefy&hide_border=true&border_radius=20&bg_color=f6f8fa" alt="stokTakip" />
-         </picture>
-         </a>
-      </td>
-   </tr>
-    <tr>
-      <td>
-         <a href="https://github.com/Huseyin-Senel/SENATUS">
-            <picture>
-               <source
-                     srcset="https://github-readme-stats.vercel.app/api/pin/?username=Huseyin-Senel&repo=SENATUS&theme=radical&hide_border=true&border_radius=20"
-                     media="(prefers-color-scheme: dark)"
-                     />
-               <img height=150 width=470 align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Huseyin-Senel&repo=SENATUS&theme=buefy&hide_border=true&border_radius=20" alt="SENATUS" />
-            </picture>
-         </a>
-      </td>
-      <td>
-         <a href="https://github.com/Huseyin-Senel/machineVision">
-            <picture>
-               <source
-                     srcset="https://github-readme-stats.vercel.app/api/pin/?username=Huseyin-Senel&repo=machineVision&theme=radical&hide_border=true&border_radius=20"
-                     media="(prefers-color-scheme: dark)"
-                     />
-               <img height=150 width=470 align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Huseyin-Senel&repo=machineVision&theme=buefy&hide_border=true&border_radius=20" alt="machineVision" />
-            </picture>
-         </a>
-      </td>
-   </tr>
 </table>
 
 <br/>
